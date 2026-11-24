@@ -3,9 +3,10 @@ import { RouterOutlet } from '@angular/router';
 import { ContadorComponent } from './contador/components/contador/contador.component';
 import { Heroe } from './heroes/heroe/heroe';
 import { Lista } from './lista/lista/lista';
+import { DbzModule } from './dbz/dbz-module';
 
 @Component({
-  imports: [RouterOutlet, ContadorComponent, Heroe, Lista],
+  imports: [RouterOutlet, ContadorComponent, Heroe, Lista, DbzModule],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
