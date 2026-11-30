@@ -1,5 +1,4 @@
 import { Component, OnInit } from '@angular/core';
-import { Personaje } from '../interfaces/personaje';
 
 @Component({
   selector: 'app-dbz-main-page',
@@ -7,15 +6,8 @@ import { Personaje } from '../interfaces/personaje';
   templateUrl: './main-page.html'
 })
 
-export class MainPageComponent {
-  public personajes: Personaje[] = [
-    {
-      nombre: 'Goku',
-      fuerza: 10000
-    },
-    {
-      nombre: 'Yamsha',
-      fuerza: 500
-    }
-  ];
+export class MainPageComponent implements OnInit {
+  constructor() { }
+
+  ngOnInit() { }
 }
